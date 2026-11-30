@@ -19,6 +19,10 @@
 # gomobile's output for the Android app (core.aar, core-sources.jar),
 # rebuilt from core/ (see core/doc/DEVELOPMENT.md).
 /app/android/app/libs/
+# The iOS app's, and hev-socks5-tunnel's static library, built on a Mac
+# (scripts/build-ios-core.sh).
+/app/ios/Frameworks/
+/app/ios/hev/build/
 
 # Portable data folders (config, account credentials, tokens, logs).
 data/
